@@ -35,6 +35,7 @@
     winetricks
     protontricks
     butler
+    slack
     # neovim stuff
     ripgrep
     fd
