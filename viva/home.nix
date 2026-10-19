@@ -36,6 +36,7 @@
     protontricks
     butler
     slack
+    wakatime-cli
     # neovim stuff
     ripgrep
     fd
