@@ -39,6 +39,7 @@
     btop
     rustup
     ffmpeg
+    zoom-us
     # neovim stuff
     ripgrep
     fd
