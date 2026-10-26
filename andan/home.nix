@@ -18,6 +18,7 @@
   ];
 
   home.packages = with pkgs; [
+    gdb
     discord
     github-desktop
     godot
