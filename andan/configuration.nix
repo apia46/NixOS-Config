@@ -26,7 +26,7 @@
     LD_LIBRARY_PATH = with pkgs; lib.makeLibraryPath [
       fontconfig
     ];
-  }
+  };
 
   home-manager.backupFileExtension = "backup";
   home-manager.users.apia = import ./home.nix;
