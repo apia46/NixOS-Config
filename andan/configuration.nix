@@ -22,6 +22,7 @@
 
   services.upower.enable = true;
 
+  programs.nix-ld.enable = true;
   environment.variables = {
     LD_LIBRARY_PATH = with pkgs; lib.makeLibraryPath [
       fontconfig
