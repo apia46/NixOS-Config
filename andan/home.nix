@@ -40,6 +40,7 @@
     rustup
     ffmpeg
     zoom-us
+    fontconfig
     # neovim stuff
     ripgrep
     fd
