@@ -18,7 +18,7 @@
   ];
 
   home.packages = with pkgs; [
-    7z
+    _7zz
     gdb
     discord
     github-desktop
