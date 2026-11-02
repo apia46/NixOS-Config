@@ -43,6 +43,7 @@
     ffmpeg
     zoom-us
     fontconfig
+    wakatime-cli
     # neovim stuff
     ripgrep
     fd
