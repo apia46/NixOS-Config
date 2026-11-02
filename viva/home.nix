@@ -9,6 +9,7 @@
 
   home.packages = with pkgs; [
     _7zz
+    unrar
     github-desktop
     godot
     godot-mono
