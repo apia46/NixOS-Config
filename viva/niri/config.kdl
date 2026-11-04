@@ -105,7 +105,7 @@ layout {
     //   together with the previously focused column.
     center-focused-column "never"
 
-    // You can customize the widths that "switch-preset-column-width" (Mod+R) toggles between.
+    // You can customize the widths that "switch-preset-column-width" (Alt_R+R) toggles between.
     preset-column-widths {
         // Proportion sets the width as a fraction of the output width, taking gaps into account.
         // For example, you can perfectly fit four windows sized "proportion 0.25" on an output.
@@ -119,7 +119,7 @@ layout {
         // fixed 1920
     }
 
-    // You can also customize the heights that "switch-preset-window-height" (Mod+Ctrl+Shift+R) toggles between.
+    // You can also customize the heights that "switch-preset-window-height" (Alt_R+Ctrl+Shift+R) toggles between.
     // preset-window-heights { }
 
     // You can change the default width of the new windows.
@@ -357,21 +357,21 @@ binds {
     // in the end. To find an XKB name for a particular key, you may use a program
     // like wev.
     //
-    // "Mod" is a special modifier equal to Super when running on a TTY, and to Alt
+    // "Alt_R" is a special modifier equal to Super when running on a TTY, and to Alt
     // when running as a winit window.
     //
     // Most actions that you can bind here can also be invoked programmatically with
     // `niri msg action do-something`.
 
-    // Mod-Shift-/, which is usually the same as Mod-?,
+    // Alt_R-Shift-/, which is usually the same as Alt_R-?,
     // shows a list of important hotkeys.
-    Mod+Shift+Slash { show-hotkey-overlay; }
+    Alt_R+Shift+Slash { show-hotkey-overlay; }
 
     // Suggested binds for running programs: terminal, app launcher, screen locker.
-    Mod+X hotkey-overlay-title="Open a Terminal: kitty" { spawn "kitty"; }
-    Mod+E hotkey-overlay-title="Run an Application: fuzzel" { spawn "fuzzel"; }
+    Alt_R+X hotkey-overlay-title="Open a Terminal: kitty" { spawn "kitty"; }
+    Alt_R+E hotkey-overlay-title="Run an Application: fuzzel" { spawn "fuzzel"; }
     Super+Alt+L hotkey-overlay-title="Lock the Screen: swaylock" { spawn "swaylock"; }
-    Mod+V { spawn-sh "~/System/viva/niri/cliphist-fuzzel-img.sh"; }
+    Alt_R+V { spawn-sh "~/System/viva/niri/cliphist-fuzzel-img.sh"; }
 
     // Example volume keys mappings for PipeWire & WirePlumber.
     // The allow-when-locked=true property makes them work even when the session is locked.
@@ -399,61 +399,61 @@ binds {
     // Open/close the Overview: a zoomed-out view of workspaces and windows.
     // You can also move the mouse into the top-left hot corner,
     // or do a four-finger swipe up on a touchpad.
-    Mod+O repeat=false { toggle-overview; }
+    Alt_R+O repeat=false { toggle-overview; }
 
-    Mod+Q repeat=false { close-window; }
+    Alt_R+Q repeat=false { close-window; }
 
-    Mod+W { focus-window-or-workspace-up; }
-    Mod+S { focus-window-or-workspace-down; }
-    Mod+A { focus-column-left; }
-    Mod+D { focus-column-right; }
-    Mod+Left { focus-column-left; }
-    Mod+Right { focus-column-right; }
+    Alt_R+W { focus-window-or-workspace-up; }
+    Alt_R+S { focus-window-or-workspace-down; }
+    Alt_R+A { focus-column-left; }
+    Alt_R+D { focus-column-right; }
+    Alt_R+Left { focus-column-left; }
+    Alt_R+Right { focus-column-right; }
 
-    Mod+Shift+A  { focus-monitor-left; }
-    Mod+Shift+D  { focus-monitor-right; }
+    Alt_R+Shift+A  { focus-monitor-left; }
+    Alt_R+Shift+D  { focus-monitor-right; }
 
-    Mod+Ctrl+W { move-window-up-or-to-workspace-up; }
-    Mod+Ctrl+S { move-window-down-or-to-workspace-down; }
+    Alt_R+Ctrl+W { move-window-up-or-to-workspace-up; }
+    Alt_R+Ctrl+S { move-window-down-or-to-workspace-down; }
 
-    Mod+Ctrl+A { move-column-left; }
-    Mod+Ctrl+D { move-column-right; }
+    Alt_R+Ctrl+A { move-column-left; }
+    Alt_R+Ctrl+D { move-column-right; }
 
-    Mod+Home { focus-column-first; }
-    Mod+End  { focus-column-last; }
-    Mod+Ctrl+Home { move-column-to-first; }
-    Mod+Ctrl+End  { move-column-to-last; }
+    Alt_R+Home { focus-column-first; }
+    Alt_R+End  { focus-column-last; }
+    Alt_R+Ctrl+Home { move-column-to-first; }
+    Alt_R+Ctrl+End  { move-column-to-last; }
 
-    Mod+Shift+Ctrl+W { move-window-to-monitor-up; }
-    Mod+Shift+Ctrl+S { move-window-to-monitor-down; }
-    Mod+Shift+Ctrl+A { move-window-to-monitor-left; }
-    Mod+Shift+Ctrl+D { move-window-to-monitor-right; }
+    Alt_R+Shift+Ctrl+W { move-window-to-monitor-up; }
+    Alt_R+Shift+Ctrl+S { move-window-to-monitor-down; }
+    Alt_R+Shift+Ctrl+A { move-window-to-monitor-left; }
+    Alt_R+Shift+Ctrl+D { move-window-to-monitor-right; }
 
     // Alternatively, there are commands to move just a single window:
-    // Mod+Shift+Ctrl+Left  { move-window-to-monitor-left; }
+    // Alt_R+Shift+Ctrl+Left  { move-window-to-monitor-left; }
     // ...
 
     // And you can also move a whole workspace to another monitor:
-    // Mod+Shift+Ctrl+Left  { move-workspace-to-monitor-left; }
+    // Alt_R+Shift+Ctrl+Left  { move-workspace-to-monitor-left; }
     // ...
 
-    Mod+Page_Down      { focus-workspace-down; }
-    Mod+Page_Up        { focus-workspace-up; }
-    Mod+U              { focus-workspace-down; }
-    Mod+I              { focus-workspace-up; }
-    Mod+Ctrl+Page_Down { move-column-to-workspace-down; }
-    Mod+Ctrl+Page_Up   { move-column-to-workspace-up; }
-    Mod+Ctrl+U         { move-column-to-workspace-down; }
-    Mod+Ctrl+I         { move-column-to-workspace-up; }
+    Alt_R+Page_Down      { focus-workspace-down; }
+    Alt_R+Page_Up        { focus-workspace-up; }
+    Alt_R+U              { focus-workspace-down; }
+    Alt_R+I              { focus-workspace-up; }
+    Alt_R+Ctrl+Page_Down { move-column-to-workspace-down; }
+    Alt_R+Ctrl+Page_Up   { move-column-to-workspace-up; }
+    Alt_R+Ctrl+U         { move-column-to-workspace-down; }
+    Alt_R+Ctrl+I         { move-column-to-workspace-up; }
 
     // Alternatively, there are commands to move just a single window:
-    // Mod+Ctrl+Page_Down { move-window-to-workspace-down; }
+    // Alt_R+Ctrl+Page_Down { move-window-to-workspace-down; }
     // ...
 
-    Mod+Shift+Page_Down { move-workspace-down; }
-    Mod+Shift+Page_Up   { move-workspace-up; }
-    Mod+Shift+U         { move-workspace-down; }
-    Mod+Shift+I         { move-workspace-up; }
+    Alt_R+Shift+Page_Down { move-workspace-down; }
+    Alt_R+Shift+Page_Up   { move-workspace-up; }
+    Alt_R+Shift+U         { move-workspace-down; }
+    Alt_R+Shift+I         { move-workspace-up; }
 
     // You can bind mouse wheel scroll ticks using the following syntax.
     // These binds will change direction based on the natural-scroll setting.
@@ -461,64 +461,64 @@ binds {
     // To avoid scrolling through workspaces really fast, you can use
     // the cooldown-ms property. The bind will be rate-limited to this value.
     // You can set a cooldown on any bind, but it's most useful for the wheel.
-    Mod+WheelScrollDown      cooldown-ms=150 { focus-workspace-down; }
-    Mod+WheelScrollUp        cooldown-ms=150 { focus-workspace-up; }
-    Mod+Ctrl+WheelScrollDown cooldown-ms=150 { move-column-to-workspace-down; }
-    Mod+Ctrl+WheelScrollUp   cooldown-ms=150 { move-column-to-workspace-up; }
+    Alt_R+WheelScrollDown      cooldown-ms=150 { focus-workspace-down; }
+    Alt_R+WheelScrollUp        cooldown-ms=150 { focus-workspace-up; }
+    Alt_R+Ctrl+WheelScrollDown cooldown-ms=150 { move-column-to-workspace-down; }
+    Alt_R+Ctrl+WheelScrollUp   cooldown-ms=150 { move-column-to-workspace-up; }
 
     // Usually scrolling up and down with Shift in applications results in
     // horizontal scrolling; these binds replicate that.
-    Mod+Shift+WheelScrollDown      { focus-column-right; }
-    Mod+Shift+WheelScrollUp        { focus-column-left; }
-    Mod+Ctrl+Shift+WheelScrollDown { move-column-right; }
-    Mod+Ctrl+Shift+WheelScrollUp   { move-column-left; }
+    Alt_R+Shift+WheelScrollDown      { focus-column-right; }
+    Alt_R+Shift+WheelScrollUp        { focus-column-left; }
+    Alt_R+Ctrl+Shift+WheelScrollDown { move-column-right; }
+    Alt_R+Ctrl+Shift+WheelScrollUp   { move-column-left; }
 
-    Mod+Ctrl+Shift+I { set-dynamic-cast-window; }
-    Mod+Ctrl+Shift+O { set-dynamic-cast-monitor; }
-    Mod+Ctrl+Shift+P { clear-dynamic-cast-target; }
+    Alt_R+Ctrl+Shift+I { set-dynamic-cast-window; }
+    Alt_R+Ctrl+Shift+O { set-dynamic-cast-monitor; }
+    Alt_R+Ctrl+Shift+P { clear-dynamic-cast-target; }
 
     // Alternatively, there are commands to move just a single window:
-    // Mod+Ctrl+1 { move-window-to-workspace 1; }
+    // Alt_R+Ctrl+1 { move-window-to-workspace 1; }
 
     // Switches focus between the current and the previous workspace.
-    // Mod+Tab { focus-workspace-previous; }
+    // Alt_R+Tab { focus-workspace-previous; }
 
     // The following binds move the focused window in and out of a column.
     // If the window is alone, they will consume it into the nearby column to the side.
     // If the window is already in a column, they will expel it out.
-    Mod+BracketLeft  { consume-or-expel-window-left; }
-    Mod+BracketRight { consume-or-expel-window-right; }
+    Alt_R+BracketLeft  { consume-or-expel-window-left; }
+    Alt_R+BracketRight { consume-or-expel-window-right; }
 
     // Consume one window from the right to the bottom of the focused column.
-    Mod+Comma  { consume-window-into-column; }
+    Alt_R+Comma  { consume-window-into-column; }
     // Expel the bottom window from the focused column to the right.
-    Mod+Period { expel-window-from-column; }
+    Alt_R+Period { expel-window-from-column; }
 
     // Cycle through widths set in preset-column-widths.
-    Mod+C { switch-preset-column-width; }
+    Alt_R+C { switch-preset-column-width; }
     // Cycling through the presets in reverse order is also possible.
-    Mod+Z { switch-preset-column-width-back; }
+    Alt_R+Z { switch-preset-column-width-back; }
 
-    Mod+Ctrl+Shift+R { switch-preset-window-height; }
-    Mod+Ctrl+R { reset-window-height; }
+    Alt_R+Ctrl+Shift+R { switch-preset-window-height; }
+    Alt_R+Ctrl+R { reset-window-height; }
 
-    Mod+F { maximize-column; }
-    Mod+Shift+F { fullscreen-window; }
+    Alt_R+F { maximize-column; }
+    Alt_R+Shift+F { fullscreen-window; }
 
     // While maximize-column leaves gaps and borders around the window,
     // maximize-window-to-edges doesn't: the window expands to the edges of the screen.
     // This bind corresponds to normal window maximizing,
     // e.g. by double-clicking on the titlebar.
-    Mod+M { maximize-window-to-edges; }
+    Alt_R+M { maximize-window-to-edges; }
 
     // Expand the focused column to space not taken up by other fully visible columns.
     // Makes the column "fill the rest of the space".
-    Mod+Ctrl+F { expand-column-to-available-width; }
+    Alt_R+Ctrl+F { expand-column-to-available-width; }
 
-    Mod+Shift+C { center-column; }
+    Alt_R+Shift+C { center-column; }
 
     // Center all fully visible columns on screen.
-    Mod+Ctrl+C { center-visible-columns; }
+    Alt_R+Ctrl+C { center-visible-columns; }
 
     // Finer width adjustments.
     // This command can also:
@@ -528,33 +528,33 @@ binds {
     // * adjust width as a percentage of screen width: "-10%" or "+10%"
     // Pixel sizes use logical, or scaled, pixels. I.e. on an output with scale 2.0,
     // set-column-width "100" will make the column occupy 200 physical screen pixels.
-    Mod+Minus { set-column-width "-10%"; }
-    Mod+Equal { set-column-width "+10%"; }
+    Alt_R+Minus { set-column-width "-10%"; }
+    Alt_R+Equal { set-column-width "+10%"; }
 
     // Finer height adjustments when in column with other windows.
-    Mod+Shift+Minus { set-window-height "-10%"; }
-    Mod+Shift+Equal { set-window-height "+10%"; }
+    Alt_R+Shift+Minus { set-window-height "-10%"; }
+    Alt_R+Shift+Equal { set-window-height "+10%"; }
 
     // Move the focused window between the floating and the tiling layout.
-    Mod+Ctrl+V       { toggle-window-floating; }
-    Mod+Ctrl+Shift+V { switch-focus-between-floating-and-tiling; }
+    Alt_R+Ctrl+V       { toggle-window-floating; }
+    Alt_R+Ctrl+Shift+V { switch-focus-between-floating-and-tiling; }
 
     // Toggle tabbed column display mode.
     // Windows in this column will appear as vertical tabs,
     // rather than stacked on top of each other.
-    Mod+Shift+X { toggle-column-tabbed-display; }
+    Alt_R+Shift+X { toggle-column-tabbed-display; }
 
     // Actions to switch layouts.
     // Note: if you uncomment these, make sure you do NOT have
     // a matching layout switch hotkey configured in xkb options above.
     // Having both at once on the same hotkey will break the switching,
     // since it will switch twice upon pressing the hotkey (once by xkb, once by niri).
-    // Mod+Space       { switch-layout "next"; }
-    // Mod+Shift+Space { switch-layout "prev"; }
+    // Alt_R+Space       { switch-layout "next"; }
+    // Alt_R+Shift+Space { switch-layout "prev"; }
 
-    Mod+Shift+S { screenshot; }
-    Mod+Alt+S { screenshot-screen; }
-    Mod+Alt+Shift+S { screenshot-window; }
+    Alt_R+Shift+S { screenshot; }
+    Alt_R+Alt+S { screenshot-screen; }
+    Alt_R+Alt+Shift+S { screenshot-window; }
 
     // Applications such as remote-desktop clients and software KVM switches may
     // request that niri stops processing the keyboard shortcuts defined here
@@ -564,15 +564,15 @@ binds {
     //
     // The allow-inhibiting=false property can be applied to other binds as well,
     // which ensures niri always processes them, even when an inhibitor is active.
-    Mod+Escape allow-inhibiting=false { toggle-keyboard-shortcuts-inhibit; }
+    Alt_R+Escape allow-inhibiting=false { toggle-keyboard-shortcuts-inhibit; }
 
     // The quit action will show a confirmation dialog to avoid accidental exits.
-    Mod+Shift+E { quit; }
+    Alt_R+Shift+E { quit; }
     Ctrl+Alt+Delete { quit; }
 
     // Powers off the monitors. To turn them back on, do any input like
     // moving the mouse or pressing any other key.
-    Mod+Shift+P { power-off-monitors; }
+    Alt_R+Shift+P { power-off-monitors; }
 }
 gestures {
     hot-corners {
