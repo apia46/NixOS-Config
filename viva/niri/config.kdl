@@ -369,7 +369,9 @@ binds {
 
     // Suggested binds for running programs: terminal, app launcher, screen locker.
     Mod+X hotkey-overlay-title="Open a Terminal: kitty" { spawn "kitty"; }
+    Ctrl+Shift+Alt+X hotkey-overlay-title="Open a Terminal: kitty" { spawn "kitty"; }
     Mod+E hotkey-overlay-title="Run an Application: fuzzel" { spawn "fuzzel"; }
+    Ctrl+Shift+Alt+E hotkey-overlay-title="Run an Application: fuzzel" { spawn "fuzzel"; }
     Super+Alt+L hotkey-overlay-title="Lock the Screen: swaylock" { spawn "swaylock"; }
     Mod+V { spawn-sh "~/System/viva/niri/cliphist-fuzzel-img.sh"; }
 
