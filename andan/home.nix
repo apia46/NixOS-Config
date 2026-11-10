@@ -18,6 +18,7 @@
   ];
 
   home.packages = with pkgs; [
+    ungoogled-chromium
     _7zz
     gdb
     discord
