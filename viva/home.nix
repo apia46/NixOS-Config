@@ -8,6 +8,7 @@
   home.stateVersion = "26.05";
 
   home.packages = with pkgs; [
+    patchelf
     _7zz
     unrar
     github-desktop
