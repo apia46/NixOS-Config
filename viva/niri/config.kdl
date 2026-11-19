@@ -66,7 +66,7 @@ input {
 // https://niri-wm.github.io/niri/Configuration:-Outputs
 // Remember to uncomment the node by removing "/-"!
 //spawn-sh-at-startup "murale ~/Videos/left.mp4 --output HDMI-A-2 --mpv-options \"mute=yes\""
-output "HDMI-A-2" { // left
+output "HDMI-A-1" { // left
     mode "1920x1080@60.000"
     scale 1
     transform "normal"
