@@ -8,7 +8,7 @@
   home.stateVersion = "26.05";
 
   home.packages = with pkgs; [
-    audacity
+    pkgsUnstable.audacity
     blender
     patchelf
     _7zz
