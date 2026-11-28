@@ -5,4 +5,4 @@ fi
 cd ~/System
 git add -A
 git commit -am "$1"
-sudo nixos-rebuild switch --flake .
+sudo nixos-rebuild switch --flake . |& nom
