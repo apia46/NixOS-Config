@@ -18,6 +18,8 @@
   ];
 
   home.packages = with pkgs; [
+    _7zz
+    gdb
     discord
     github-desktop
     godot
@@ -39,6 +41,9 @@
     btop
     rustup
     ffmpeg
+    zoom-us
+    fontconfig
+    wakatime-cli
     # neovim stuff
     ripgrep
     fd
