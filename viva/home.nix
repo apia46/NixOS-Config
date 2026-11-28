@@ -89,7 +89,7 @@
   home.file.".local/share/godot/export_templates/4.6.3.stable.mono".source = "${pkgs.godotPackages_4.export-templates-mono-bin}/share/godot/export_templates/4.6.3.stable.mono";
 
   nixpkgs.config.permittedInsecurePackages = [
-    "electron-39.8.10"
+    "electron-42.11.18"
   ];
 
   xdg.configFile."niri/config.kdl".source = niri/config.kdl;
