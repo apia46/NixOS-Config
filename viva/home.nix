@@ -8,7 +8,7 @@
   home.stateVersion = "26.05";
 
   home.packages = with pkgs; [
-    chromium
+    ungoogled-chromium
     pkgsUnstable.audacity
     nix-output-monitor
     blender
