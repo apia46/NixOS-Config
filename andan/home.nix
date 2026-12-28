@@ -74,9 +74,9 @@
 
   home.pointerCursor = {
     enable = true;
-    package = with pkgs; phinger-cursors;
-    size = 24;
-    name = "phinger-cursors-light";
+    package = with pkgs; capitaine-cursors;
+    size = 32;
+    name = "capitaine-cursors-white";
   };
 
   programs.kitty = {
