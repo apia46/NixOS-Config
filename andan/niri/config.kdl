@@ -76,7 +76,7 @@ output "eDP-1" {
 
 prefer-no-csd
 
-spawn-at-startup "noctalia-shell"
+spawn-at-startup "noctalia"
 
 // Settings that influence how windows are positioned and sized.
 // Find more information on the wiki:
@@ -572,6 +572,6 @@ gestures {
 }
 
 cursor {
-    xcursor-theme "phinger-cursors-white"
+    xcursor-theme "capitaine-cursors-white"
     xcursor-size 24
 }

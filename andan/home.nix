@@ -77,7 +77,7 @@
     gtk.enable = true;
     x11.enable = true;
     package = with pkgs; capitaine-cursors;
-    size = 32;
+    size = 24;
     name = "capitaine-cursors-white";
   };
 
