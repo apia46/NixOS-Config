@@ -8,7 +8,13 @@
   home.stateVersion = "26.05";
 
   home.packages = with pkgs; [
+    ungoogled-chromium
+    pkgsUnstable.audacity
+    nix-output-monitor
+    blender
+    patchelf
     _7zz
+    unrar
     github-desktop
     godot
     godot-mono
@@ -35,12 +41,8 @@
     winetricks
     protontricks
     butler
-    # cpp stuff (doesnt even work)
-    meson
-    ninja
-    libclang
-    libllvm
-    lld
+    slack
+    wakatime-cli
     # neovim stuff
     ripgrep
     fd
@@ -88,7 +90,7 @@
   home.file.".local/share/godot/export_templates/4.6.3.stable.mono".source = "${pkgs.godotPackages_4.export-templates-mono-bin}/share/godot/export_templates/4.6.3.stable.mono";
 
   nixpkgs.config.permittedInsecurePackages = [
-    "electron-39.8.10"
+    "electron-42.11.18"
   ];
 
   xdg.configFile."niri/config.kdl".source = niri/config.kdl;
@@ -139,24 +141,6 @@
         publisher = "kdl-org";
         version = "2.1.3";
         sha256 = "sha256-Jssmb5owrgNWlmLFSKCgqMJKp3sPpOrlEUBwzZSSpbM";
-      }
-      {
-        name = "kylin-cmake-tools";
-        publisher = "kylinideteam";
-        version = "0.3.1";
-        sha256 = "sha256-Fk4Kln9VmuR24KjY+yfyKmrkv9LBYBBwOLJXATpzZ7k=";
-      }
-      {
-        name = "kylin-clangd";
-        publisher = "kylinideteam";
-        version = "0.6.0";
-        sha256 = "sha256-JWghoSokd93NCTN7+LwFkyIxzZBoZ0mc77aNDr+BdJk=";
-      }
-      {
-        name = "cppdebug";
-        publisher = "kylinideteam";
-        version = "0.4.0";
-        sha256 = "sha256-7biMU0hWmQu5oNHnuSady0iOVLJTvlWj1Dli52xPg/w=";
       }
     ];
   };
