@@ -573,5 +573,5 @@ gestures {
 
 cursor {
     xcursor-theme "capitaine-cursors-white"
-    xcursor-size 24
+    xcursor-size 32
 }
