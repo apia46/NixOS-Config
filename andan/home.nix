@@ -21,7 +21,7 @@
     ungoogled-chromium
     _7zz
     gdb
-    discord
+    pkgsUnstable.discord
     github-desktop
     godot
     godot-mono
