@@ -31,7 +31,7 @@
     obsidian
     libreoffice
     git
-    #aseprite
+    aseprite
     steam
     gh
     fastfetch
