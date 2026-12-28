@@ -74,6 +74,8 @@
 
   home.pointerCursor = {
     enable = true;
+    gtk.enable = true;
+    x11.enable = true;
     package = with pkgs; capitaine-cursors;
     size = 32;
     name = "capitaine-cursors-white";
