@@ -72,8 +72,6 @@
     };
   };
 
-  home.file.".icons/default".source = "${pkgs.capitaine-cursors}/share/icons/capitaine-cursors-white";
-
   home.pointerCursor = {
     enable = true;
     gtk.enable = true;
