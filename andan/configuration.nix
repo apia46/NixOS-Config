@@ -29,6 +29,11 @@
     ];
   };
 
+  fonts.enableDefaultPackages = true;
+  fonts.packages = with pkgs; [
+    font-awesome
+  ] ++ builtins.filter lib.attrsets.isDerivation (builtins.attrValues pkgs.nerd-fonts);
+
   home-manager.backupFileExtension = "backup";
   home-manager.users.apia = import ./home.nix;
 
